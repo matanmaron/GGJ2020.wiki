@@ -26,7 +26,8 @@ Breaking Cat serves as a testament to the creativity and teamwork fostered by ga
 
 # **References**
 Maron, Matan. (2020). "Breaking Cat." | 
-https://matanmaron.wixsite.com/home | https://v3.globalgamejam.org/2020/games/breaking-cat-0
+https://matanmaron.wixsite.com/home | 
+https://v3.globalgamejam.org/2020/games/breaking-cat-0
 
 # **Category**
 Video Games | 
