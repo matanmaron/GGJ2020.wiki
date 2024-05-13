@@ -3,7 +3,7 @@ https://matanmaron.itch.io/breaking-cat
 
 # **Gameplay**
 ![image](https://github.com/matanmaron/GGJ2020/blob/master/Assets/breakingcat.jpg)
-https://youtu.be/PFhqIoANskI
+![video](https://youtu.be/PFhqIoANskI)
 
 Breaking Cat is a game created for the Global Game Jam 2020 within a tight timeframe of 48 hours. In this two-player game, one player assumes the role of a mischievous cat, while the other takes on the responsibility of the owner. The cat's objective is to wreak havoc and destroy the house, while the owner must clean up the mess and repair the damage. If the owner catches the cat, they can temporarily jail the troublemaker. The player with the most points accumulated within 60 seconds wins the game.
 
